@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0A0F1C" />
+  <rect x="20" y="20" width="472" height="472" rx="96" stroke="#1E293B" stroke-width="8" />
+  <!-- Precision Steering Emblem -->
+  <circle cx="256" cy="256" r="144" stroke="#10B981" stroke-width="26" />
+  <circle cx="256" cy="256" r="36" fill="#F59E0B" />
+  <path d="M126 242 H222" stroke="#10B981" stroke-width="24" stroke-linecap="round" />
+  <path d="M290 242 H386" stroke="#10B981" stroke-width="24" stroke-linecap="round" />
+  <path d="M256 292 V390" stroke="#10B981" stroke-width="24" stroke-linecap="round" />
+  <!-- Top center driving alignment mark -->
+  <rect x="244" y="102" width="24" height="26" rx="6" fill="#F59E0B" />
+</svg>

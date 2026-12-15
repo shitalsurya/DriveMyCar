@@ -1,0 +1,6 @@
+{
+  "name": "DriveMyCar",
+  "description": "Trusted Drivers. Zero Cancellations. Verified in-house chauffeurs across Pune, PCMC, and the Mumbai Airport corridor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
